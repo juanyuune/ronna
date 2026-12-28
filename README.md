@@ -5,7 +5,7 @@
 <p align="center">
   <strong><a href="https://juanyuune.github.io/ronna/app/">Use it in your browser</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://github.com/juanyuune/ronna/releases/download/v0.4.0/ronna_0.4.0_x64-setup.exe">Download for Windows</a></strong>
+  <strong><a href="https://github.com/juanyuune/ronna/releases/download/v0.4.1/ronna_0.4.1_x64-setup.exe">Download for Windows</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://juanyuune.github.io/ronna/">Website</a></strong>
 </p>
@@ -35,7 +35,7 @@ ronna is a free figure editor for biology papers. Draw pathways, mechanisms and 
 | Without internet | Needs the website | Works, apart from the Assistant |
 | Claude | Copies your request for you to paste | Draws and changes the figure for you |
 
-Windows may say "Windows protected your PC", because the installer has no paid signing certificate yet. Choose **More info**, then **Run anyway**. The [release page](https://github.com/juanyuune/ronna/releases/tag/v0.4.0) lists the SHA-256 of the file, so you can check it.
+Windows may say "Windows protected your PC", because the installer has no paid signing certificate yet. Choose **More info**, then **Run anyway**. The [release page](https://github.com/juanyuune/ronna/releases/tag/v0.4.1) lists the SHA-256 of the file, so you can check it.
 
 ## Draw with Claude (optional)
 
@@ -52,7 +52,7 @@ When you press Send, your request and the open figure go to Anthropic under your
 
 ## What is in this repository
 
-The finished website and browser app, as served at <https://juanyuune.github.io/ronna/>. The Windows installer is under [Releases](https://github.com/juanyuune/ronna/releases/tag/v0.4.0).
+The finished website and browser app, as served at <https://juanyuune.github.io/ronna/>. The Windows installer is under [Releases](https://github.com/juanyuune/ronna/releases/tag/v0.4.1).
 
 Found a problem or missing an icon? [Open an issue](https://github.com/juanyuune/ronna/issues).
 
