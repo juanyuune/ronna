@@ -1,0 +1,17 @@
+name: Missing icon or wrong name
+description: Ask for an icon, or correct a biology name
+title: "Icon: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which cell, protein, organism or tool?
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What is missing or wrong?
+      description: For a wrong name, add a source, such as a paper or database entry. For a new icon, a link to a drawing with an open licence helps.
+    validations:
+      required: true

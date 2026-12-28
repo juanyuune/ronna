@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something does not work, or is hard to understand
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please do not attach unpublished figures or data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see? A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you use ronna?
+      options: [Windows app, Edge, Chrome, Firefox, Safari, Another browser]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It is at the bottom left of the start page.
+      placeholder: "0.4.2"
+    validations:
+      required: true

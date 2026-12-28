@@ -1,16 +1,18 @@
 <p align="center">
-  <a href="https://juanyuune.github.io/ronna/"><img src="img/banner.jpg" width="100%" alt="ronna: biology figures, drawn at the size they print. A 3D scene of green T cells holding on to an amber cancer cell." /></a>
+  <a href="https://juanyuune.github.io/ronna/"><img src="img/banner.jpg" width="100%" alt="ronna: biology figures, ready for your journal. A 3D scene of green T cells holding on to an amber cancer cell." /></a>
 </p>
 
 <p align="center">
   <strong><a href="https://juanyuune.github.io/ronna/app/">Use it in your browser</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://github.com/juanyuune/ronna/releases/download/v0.4.1/ronna_0.4.1_x64-setup.exe">Download for Windows</a></strong>
+  <strong><a href="https://github.com/juanyuune/ronna/releases/download/v0.4.2/ronna_0.4.2_x64-setup.exe">Download for Windows</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <strong><a href="https://juanyuune.github.io/ronna/">Website</a></strong>
 </p>
 
-ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures, check them, and export them for your journal. There is no sign-up, and your figures stay on your own computer.
+ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures with icons made by scientific artists, check them against your journal's size, and export the files it asks for. There is no sign-up, and your figures stay on your own computer.
+
+[User guide](docs/USER_GUIDE.md) · [Changes](CHANGELOG.md) · [Security and privacy](SECURITY.md) · [Validation](docs/VALIDATION.md) · [Credits and licences](THIRD_PARTY_NOTICES.md)
 
 <img src="img/editor.webp" width="100%" alt="The ronna editor with a two-column figure about ATP sites in receptor kinases" />
 
@@ -35,7 +37,7 @@ ronna is a free figure editor for biology papers. Draw pathways, mechanisms and 
 | Without internet | Needs the website | Works, apart from the Assistant |
 | Claude | Copies your request for you to paste | Draws and changes the figure for you |
 
-Windows may say "Windows protected your PC", because the installer has no paid signing certificate yet. Choose **More info**, then **Run anyway**. The [release page](https://github.com/juanyuune/ronna/releases/tag/v0.4.1) lists the SHA-256 of the file, so you can check it.
+Windows may say "Windows protected your PC", because the installer has no paid signing certificate yet. Choose **More info**, then **Run anyway**. The [release page](https://github.com/juanyuune/ronna/releases/tag/v0.4.2) lists the SHA-256 of the file, so you can check it.
 
 ## Draw with Claude (optional)
 
@@ -50,17 +52,33 @@ Everyone uses their own Claude account. ronna has no shared account and never as
 
 When you press Send, your request and the open figure go to Anthropic under your account. Under **Sharing** you can hold back text and data, or turn it off.
 
-## What is in this repository
+Codex, Gemini CLI and Ollama can be connected too, but have not been tested with real accounts. See the [user guide](docs/USER_GUIDE.md#the-assistant).
 
-The finished website and browser app, as served at <https://juanyuune.github.io/ronna/>. The Windows installer is under [Releases](https://github.com/juanyuune/ronna/releases/tag/v0.4.1).
+## Documents
 
-Found a problem or missing an icon? [Open an issue](https://github.com/juanyuune/ronna/issues).
+| | |
+|---|---|
+| [User guide](docs/USER_GUIDE.md) | Drawing, icons, checking, exporting and shortcuts |
+| [Changes](CHANGELOG.md) | What is new in each version |
+| [Validation](docs/VALIDATION.md) | What was tested, and what was not |
+| [Security and privacy](SECURITY.md) | Where your data goes, and how to report a problem privately |
+| [Third-party notices](THIRD_PARTY_NOTICES.md) | FigSmith, icons, fonts, code and structures |
+| [Icon credits](ICON_CREDITS.md) | Every artist, by name |
+| [Library licences](THIRD_PARTY_LICENSES.txt) | The licence text of every code library |
+
+This repository holds the finished website and browser app, as served at <https://juanyuune.github.io/ronna/>. The Windows installer is under [Releases](https://github.com/juanyuune/ronna/releases/tag/v0.4.2). The source code is not published here.
+
+Found a problem or missing an icon? See [how to help](CONTRIBUTING.md).
+
+## Cite ronna
+
+Choose **Cite this repository** at the top right of this page on GitHub. Credit the icon artists as well; ronna writes that text for you.
 
 ## Credits and licence
 
-ronna is based on [FigSmith](https://github.com/jameshyojaelee/FigSmith) 0.3.0 by James Lee (Bio for Humanity), under the [MIT License](LICENSE.txt). Icon sources and their licences are in the [notices](THIRD_PARTY_NOTICES.txt); some icons need a credit when you publish.
+ronna is based on [FigSmith](https://github.com/jameshyojaelee/FigSmith) 0.3.0 by James Lee (Bio for Humanity), and is free under the [MIT License](LICENSE.txt). The icons, fonts and libraries keep their own licences, listed in the [third-party notices](THIRD_PARTY_NOTICES.md).
 
-The cells on the home page are schematic: grown by code and drawn to one scale. The 3D receptor joins three published structures from the Protein Data Bank: [3NJP](https://doi.org/10.1128/MCB.00742-10), [2M20](https://doi.org/10.1016/j.cell.2012.12.032) and [2GS6](https://doi.org/10.1016/j.cell.2006.05.013). The lipids, the links between the structures and their placing are schematic.
+The cells on the website are schematic: generated by code and drawn to one scale. The 3D receptor joins three published structures; its lipids, links and placing are schematic.
 
 **Bioinformatics Lab**<br />
 Computer Science and Engineering, Yuan Ze University
