@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ronna: biology figures at print size</title>
+    <meta name="description" content="A free figure editor for biology papers. Use it in your browser or install it on Windows." />
+    <meta name="theme-color" content="#F0FDF9" />
+    <link rel="icon" type="image/svg+xml" href="app/favicon.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="./" aria-label="ronna, home"><img src="app/favicon.svg" alt="" width="28" height="28" />ronna</a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#choose">Browser or Windows</a>
+        <a href="#claude">Claude</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#download">Download</a>
+      </nav>
+      <a class="button small" href="app/">Open ronna</a>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <h1>Biology figures, drawn at the size they print</h1>
+        <div class="lead">
+          <p>ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures, check them, and export them for your journal.</p>
+          <p class="actions">
+            <a class="button" href="app/">Use it in your browser</a>
+            <a class="button quiet" href="#download">Download for Windows</a>
+          </p>
+          <p class="fine">No sign-up. Your figures stay on your own computer.</p>
+        </div>
+        <img class="shot" src="img/editor.webp" width="2000" height="1194" alt="The ronna editor with a two-column figure about ATP sites in receptor kinases: a membrane drawing, a model diagram and a bar chart" />
+      </section>
+
+      <section id="features" class="features">
+        <h2>From an empty page to a journal file</h2>
+        <div class="row">
+          <div>
+            <h3>Find the right icon by the name you use</h3>
+            <p>5,109 icons drawn by artists, from Servier Medical Art, NIAID BioArt, Bioicons, SciDraw, Reactome and Health Icons. Search “RBC”, “erythrocyte” or “red blood cell” and get the same cells.</p>
+            <p>Another 55,320 computer-drawn diagrams and chemical structures sit in their own list.</p>
+          </div>
+          <img src="img/icons.webp" width="1400" height="891" loading="lazy" alt="The icon library, with topics such as cells, immunity and receptors on the left" />
+        </div>
+        <div class="row flip">
+          <div>
+            <h3>Fix problems before the journal finds them</h3>
+            <p>Figure Check looks at text size, line width, picture resolution, colours for colour-blind readers and missing credits, against the journal size you chose.</p>
+          </div>
+          <img src="img/check.webp" width="1400" height="836" loading="lazy" alt="Figure Check open beside a figure" />
+        </div>
+        <div class="row">
+          <div>
+            <h3>Export what the journal asks for</h3>
+            <p>PDF, SVG, EPS, PNG and TIFF at the exact print size, PowerPoint for talks, and video for an animated version. Credits for the icons you used are written for you.</p>
+          </div>
+          <img src="img/export.webp" width="1400" height="1044" loading="lazy" alt="The export window with PDF, SVG, EPS, PNG and TIFF" />
+        </div>
+      </section>
+
+      <section id="choose" class="choose">
+        <h2>Browser or Windows?</h2>
+        <p class="intro">The drawing tools are the same. A figure saved in one opens in the other.</p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr><td></td><th scope="col">In your browser</th><th scope="col">Windows app</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">To start</th><td>Nothing to install. The first visit loads about 135 MB of icons and tools.</td><td>One 137 MB installer. No administrator needed.</td></tr>
+              <tr><th scope="row">Works on</th><td>A computer with an up-to-date Edge, Chrome, Firefox or Safari</td><td>Windows 10 or 11, 64-bit</td></tr>
+              <tr><th scope="row">Your files</th><td>In Edge and Chrome you choose where to save; other browsers put them in Downloads</td><td>Saved in place, and opened with a double-click</td></tr>
+              <tr><th scope="row">Without internet</th><td>Needs this website</td><td>Works, apart from the Assistant</td></tr>
+              <tr><th scope="row">Claude</th><td>Copies your request for you to paste into Claude</td><td>Draws and changes the figure for you</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="claude" class="claude">
+        <div>
+          <h2>Ask Claude, with your own account</h2>
+          <p>Describe a figure, or a change to one, and Claude draws it with real icons that you can still move and edit. This part is optional.</p>
+          <p><strong>Everyone uses their own Claude account.</strong> ronna has no shared account and never asks for your password. The Windows app starts the Claude Code that is installed and signed in on that computer, so the usage counts on that person’s plan.</p>
+          <ol>
+            <li>Install the ronna Windows app.</li>
+            <li>Install Claude Code: open PowerShell and run <code>irm https://claude.ai/install.ps1 | iex</code></li>
+            <li>Type <code>claude</code> in a new window. Your browser opens; sign in with your own account.</li>
+            <li>Open ronna, then <strong>Assistant</strong>. It should say “Connected” and list Claude Code as installed.</li>
+          </ol>
+          <p class="fine">Claude Code needs a paid Claude plan (Pro, Max, Ultra, Team or Enterprise) or a Console account. The free plan does not include it.</p>
+          <p class="fine">On a shared computer, type <code>/logout</code> in Claude Code when you finish. Otherwise the next person on the same Windows account uses your plan.</p>
+        </div>
+        <img src="img/claude.webp" width="950" height="790" loading="lazy" alt="A MAPK pathway drawn by the Assistant, with Claude's explanation beside it" />
+      </section>
+
+      <section id="privacy" class="privacy">
+        <h2>Where your figures go</h2>
+        <dl>
+          <div><dt>This website</dt><dd>It sends you the editor and nothing comes back. It has no accounts, no cookies and no visitor tracking.</dd></div>
+          <div><dt>Your figures</dt><dd>They are drawn and saved on your computer. In the browser, recent figures are kept in that browser, so use a private window on a shared computer.</dd></div>
+          <div><dt>Claude</dt><dd>When you press Send, your request and the open figure go to Anthropic under your own account. Under Sharing you can hold back text and data, or turn it off.</dd></div>
+        </dl>
+      </section>
+
+      <section id="download" class="download">
+        <div>
+          <h2>Download for Windows</h2>
+          <p>Version 0.3.0 for Windows 10 and 11, 64-bit. 137 MB, free.</p>
+          <p class="actions">
+            <a class="button" href="https://github.com/juanyuune/ronna/releases/download/v0.3.0/ronna_0.3.0_x64-setup.exe" download>Download ronna</a>
+            <a class="button quiet" href="app/">Continue in the browser</a>
+          </p>
+        </div>
+        <div class="install">
+          <h3>When you open the installer</h3>
+          <p>Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. If you downloaded it from this page, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+          <p>To check that the file arrived unchanged, run this in PowerShell and compare the result:</p>
+          <p><code>Get-FileHash $HOME\Downloads\ronna_0.3.0_x64-setup.exe</code></p>
+          <p><code class="hash">90C4B73380B9C738DF05485C69355FD468CF3465863FD3677257E856BB4FBFA9</code></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Free under the <a href="LICENSE.txt">MIT License</a>. Based on FigSmith by James Lee. Icon sources and licences are in the <a href="THIRD_PARTY_NOTICES.txt">notices</a>; some icons need a credit when you publish.</p>
+    </footer>
+  </body>
+</html>
