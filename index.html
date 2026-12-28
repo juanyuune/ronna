@@ -7,15 +7,17 @@
     <meta name="description" content="A free figure editor for biology papers, from the Bioinformatics Lab, Computer Science and Engineering, Yuan Ze University. Use it in your browser or install it on Windows." />
     <meta property="og:title" content="ronna: biology figures at print size" />
     <meta property="og:description" content="A free figure editor for biology papers. Use it in your browser or install it on Windows." />
-    <meta property="og:image" content="https://juanyuune.github.io/ronna/img/banner.png" />
+    <meta property="og:image" content="https://juanyuune.github.io/ronna/img/banner.jpg" />
     <meta name="theme-color" content="#F0FDF9" />
     <link rel="icon" type="image/svg+xml" href="app/favicon.svg" />
     <link rel="stylesheet" href="site.css" />
+    <link rel="preload" as="image" href="img/cells.webp" />
+    <script type="module" src="cells.js"></script>
     <script type="module" src="receptor.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="top">
+    <header class="top" id="top">
       <a class="brand" href="./" aria-label="ronna, home"><img src="app/favicon.svg" alt="" width="28" height="28" />ronna</a>
       <nav aria-label="Main">
         <a href="#features">Features</a>
@@ -28,16 +30,41 @@
     </header>
 
     <main id="main">
+      <section class="scene" data-cells>
+        <div class="view">
+          <img class="still" src="img/cells.webp" width="1920" height="1080" alt="" />
+          <canvas tabindex="0" role="img" aria-label="3D scene: green T cells, covered in fine projections, hold on to a larger amber cancer cell. Drag or use the arrow keys to look around it."></canvas>
+          <div class="words">
+            <h1>Biology figures, drawn at the size they print</h1>
+            <p>ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures, check them, and export them for your journal.</p>
+            <p class="actions">
+              <a class="button" href="app/">Use it in your browser</a>
+              <a class="button white" href="#download">Download for Windows</a>
+            </p>
+            <p class="fine">No sign-up. Your figures stay on your own computer.</p>
+          </div>
+          <p class="from"><strong>Bioinformatics Lab</strong>Computer Science and Engineering, Yuan Ze University</p>
+          <div class="then">
+            <h2>One clear panel</h2>
+            <p>A good figure shows less than the scene it came from. In ronna you choose the width your journal prints, and text, lines and scale bars keep that size from the first draft to the final PDF.</p>
+            <p class="fine">The cells here are schematic: grown by code, coloured by us and drawn to one scale.</p>
+          </div>
+          <div class="panel" aria-hidden="true">
+            <b>a</b>
+            <p class="name" data-cell="0" data-side="left" style="top: 47%"><i></i>Cancer cell</p>
+            <p class="name" data-cell="2" style="top: 4%"><i></i>Cytotoxic T cell</p>
+            <p class="bar"><i data-um="5"></i>5 µm</p>
+            <p class="width"><span>85 mm</span></p>
+          </div>
+          <button type="button" class="pause" data-pause="on" aria-label="Pause the cells"></button>
+        </div>
+      </section>
+
       <section class="hero" data-receptor="whole">
         <div class="words">
-          <h1>Biology figures, drawn at the size they print</h1>
-          <p>ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures, check them, and export them for your journal.</p>
-          <p class="actions">
-            <a class="button" href="app/">Use it in your browser</a>
-            <a class="button quiet" href="#download">Download for Windows</a>
-          </p>
-          <p class="fine">No sign-up. Your figures stay on your own computer.</p>
-          <p class="from"><strong>Bioinformatics Lab</strong>Computer Science and Engineering, Yuan Ze University</p>
+          <h2>Down to a single receptor</h2>
+          <p>This is the EGF receptor in a cell membrane, built from the atoms of three published structures. Turn it, then scroll on to see the same receptor as a figure in ronna.</p>
+          <p class="fine">Structures: PDB <a href="https://doi.org/10.1128/MCB.00742-10">3NJP</a>, <a href="https://doi.org/10.1016/j.cell.2012.12.032">2M20</a> and <a href="https://doi.org/10.1016/j.cell.2006.05.013">2GS6</a>, joined at one scale. The lipids, the links between the structures and their placing are schematic.</p>
         </div>
         <div class="stage">
           <img src="img/receptor.webp" width="1200" height="1200" alt="" />
@@ -53,7 +80,6 @@
 
       <div class="shown">
         <img class="shot" src="img/editor.webp" width="2000" height="1194" alt="The ronna editor with a two-column figure about ATP sites in receptor kinases: a membrane drawing, a model diagram and a bar chart" />
-        <p class="fine">The same receptor as a figure in ronna. The 3D model joins three published structures at one scale: PDB <a href="https://doi.org/10.1128/MCB.00742-10">3NJP</a>, <a href="https://doi.org/10.1016/j.cell.2012.12.032">2M20</a> and <a href="https://doi.org/10.1016/j.cell.2006.05.013">2GS6</a>. The lipids, the links between the structures and their placing are schematic.</p>
       </div>
 
       <section id="features" class="features">
@@ -130,9 +156,9 @@
       <section id="download" class="download">
         <div>
           <h2>Download for Windows</h2>
-          <p>Version 0.3.0 for Windows 10 and 11, 64-bit. 137 MB, free.</p>
+          <p>Version 0.4.0 for Windows 10 and 11, 64-bit. 137 MB, free.</p>
           <p class="actions">
-            <a class="button" href="https://github.com/juanyuune/ronna/releases/download/v0.3.0/ronna_0.3.0_x64-setup.exe" download>Download ronna</a>
+            <a class="button" href="https://github.com/juanyuune/ronna/releases/download/v0.4.0/ronna_0.4.0_x64-setup.exe" download>Download ronna</a>
             <a class="button quiet" href="app/">Continue in the browser</a>
           </p>
         </div>
@@ -148,8 +174,8 @@
           <div>
             <h3>Check the file</h3>
             <p>To check that it arrived unchanged, run this in PowerShell and compare the result:</p>
-            <p><code>Get-FileHash $HOME\Downloads\ronna_0.3.0_x64-setup.exe</code></p>
-            <p><code class="hash">B9D412C43C99BAEBB7C519C20B6CEAAA3C882A7C6A6318FBCF5E3B35313A3FE5</code></p>
+            <p><code>Get-FileHash $HOME\Downloads\ronna_0.4.0_x64-setup.exe</code></p>
+            <p><code class="hash">40C97A0BBBFBBE907DE8154C24DFAC7FE12EA48D97109210D84CF5C5FC88DCCC</code></p>
           </div>
         </div>
       </section>
