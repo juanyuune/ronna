@@ -4,10 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ronna: biology figures at print size</title>
-    <meta name="description" content="A free figure editor for biology papers. Use it in your browser or install it on Windows." />
+    <meta name="description" content="A free figure editor for biology papers, from the Bioinformatics Lab, Computer Science and Engineering, Yuan Ze University. Use it in your browser or install it on Windows." />
     <meta name="theme-color" content="#F0FDF9" />
     <link rel="icon" type="image/svg+xml" href="app/favicon.svg" />
     <link rel="stylesheet" href="site.css" />
+    <script type="module" src="receptor.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -24,18 +25,33 @@
     </header>
 
     <main id="main">
-      <section class="hero">
-        <h1>Biology figures, drawn at the size they print</h1>
-        <div class="lead">
+      <section class="hero" data-receptor="whole">
+        <div class="words">
+          <h1>Biology figures, drawn at the size they print</h1>
           <p>ronna is a free figure editor for biology papers. Draw pathways, mechanisms and multi-panel figures, check them, and export them for your journal.</p>
           <p class="actions">
             <a class="button" href="app/">Use it in your browser</a>
             <a class="button quiet" href="#download">Download for Windows</a>
           </p>
           <p class="fine">No sign-up. Your figures stay on your own computer.</p>
+          <p class="from"><strong>Bioinformatics Lab</strong>Computer Science and Engineering, Yuan Ze University</p>
         </div>
-        <img class="shot" src="img/editor.webp" width="2000" height="1194" alt="The ronna editor with a two-column figure about ATP sites in receptor kinases: a membrane drawing, a model diagram and a bar chart" />
+        <div class="stage">
+          <img src="img/receptor.webp" width="1200" height="1200" alt="" />
+          <canvas tabindex="0" role="img" aria-label="3D model of the EGF receptor in a cell membrane: two receptors with EGF bound outside the cell, and two kinase domains with ATP inside. Drag or use the arrow keys to turn it."></canvas>
+          <p class="tag" style="top: 14%" data-at="43,-17,111;-44,16,112"><i></i>EGF</p>
+          <p class="tag" style="top: 32%" data-at="20,0,75;-20,0,75"><i></i>EGF receptor</p>
+          <p class="tag" style="top: 52%" data-at="60,0,20;-60,0,20;0,60,20;0,-60,20;42,42,20;-42,42,20;42,-42,20;-42,-42,20"><i></i>Cell membrane</p>
+          <p class="tag" style="top: 78%" data-at="25,0,-61;-24,-0,-64"><i></i>Kinase domain</p>
+          <p class="scale"><i data-nm="5"></i>5 nm</p>
+          <button type="button" class="pause" data-pause="on" aria-label="Stop turning"></button>
+        </div>
       </section>
+
+      <div class="shown">
+        <img class="shot" src="img/editor.webp" width="2000" height="1194" alt="The ronna editor with a two-column figure about ATP sites in receptor kinases: a membrane drawing, a model diagram and a bar chart" />
+        <p class="fine">The same receptor as a figure in ronna. The 3D model joins three published structures at one scale: PDB <a href="https://doi.org/10.1128/MCB.00742-10">3NJP</a>, <a href="https://doi.org/10.1016/j.cell.2012.12.032">2M20</a> and <a href="https://doi.org/10.1016/j.cell.2006.05.013">2GS6</a>. The lipids, the links between the structures and their placing are schematic.</p>
+      </div>
 
       <section id="features" class="features">
         <h2>From an empty page to a journal file</h2>
@@ -117,17 +133,27 @@
             <a class="button quiet" href="app/">Continue in the browser</a>
           </p>
         </div>
+        <div class="stage" data-receptor="kinases">
+          <canvas role="img" aria-label="3D model of the two active EGF receptor kinase domains, with ATP in amber"></canvas>
+          <button type="button" class="pause" data-pause="on" aria-label="Stop turning"></button>
+        </div>
         <div class="install">
-          <h3>When you open the installer</h3>
-          <p>Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. If you downloaded it from this page, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
-          <p>To check that the file arrived unchanged, run this in PowerShell and compare the result:</p>
-          <p><code>Get-FileHash $HOME\Downloads\ronna_0.3.0_x64-setup.exe</code></p>
-          <p><code class="hash">90C4B73380B9C738DF05485C69355FD468CF3465863FD3677257E856BB4FBFA9</code></p>
+          <div>
+            <h3>When you open the installer</h3>
+            <p>Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. If you downloaded it from this page, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+          </div>
+          <div>
+            <h3>Check the file</h3>
+            <p>To check that it arrived unchanged, run this in PowerShell and compare the result:</p>
+            <p><code>Get-FileHash $HOME\Downloads\ronna_0.3.0_x64-setup.exe</code></p>
+            <p><code class="hash">B9D412C43C99BAEBB7C519C20B6CEAAA3C882A7C6A6318FBCF5E3B35313A3FE5</code></p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
+      <p class="from"><strong>Bioinformatics Lab</strong>Computer Science and Engineering, Yuan Ze University</p>
       <p>Free under the <a href="LICENSE.txt">MIT License</a>. Based on FigSmith by James Lee. Icon sources and licences are in the <a href="THIRD_PARTY_NOTICES.txt">notices</a>; some icons need a credit when you publish.</p>
     </footer>
   </body>
