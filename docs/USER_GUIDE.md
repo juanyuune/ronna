@@ -29,6 +29,14 @@ You can also open one of the lab figures on the start page as your own copy.
 - Turn on **No credit** to see only artwork you can use without naming the artist.
 - For all other artwork, ronna writes the credit text. Find it in Figure Check, under **Credits**, and copy it into your legend.
 
+### Change the colour of an icon
+
+1. Click the icon on your page and choose **Colour** above it.
+2. In the picture, click the part you want, such as the nucleus. A line shows what will change. Shift-click adds another part.
+3. Pick a colour. Only that part changes, and its light and shade stay.
+
+You can also choose one of the icon's colours to change it everywhere in that icon, or **Whole icon**. **Reset this part** and **Artist's colours** take you back.
+
 ## Membranes, DNA, plates and arrows
 
 - **Membrane:** drag to draw it. Place a receptor in it and the lipids make room.

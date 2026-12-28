@@ -2,6 +2,12 @@
 
 Older figures and settings carry over to each new version.
 
+## 0.4.3
+
+- A **Colour** button above every icon. Click one part, such as the nucleus, and only that part changes. You can also change one colour everywhere in the icon, or the whole icon.
+- Works on all 60,429 icons, including those that could not be recoloured before. Light and shade stay.
+- **Artist's colours** brings the original back.
+
 ## 0.4.2
 
 - The Recent list has a bin icon beside each figure, **Clear list**, and **Undo**.

@@ -24,6 +24,6 @@ body:
     attributes:
       label: Version
       description: It is at the bottom left of the start page.
-      placeholder: "0.4.2"
+      placeholder: "0.4.3"
     validations:
       required: true

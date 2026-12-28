@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: If ronna helped you make a figure, you can cite it like this. Please also credit the icon artists; ronna writes that text for you.
 title: "ronna: a figure editor for biology papers"
 type: software
-version: 0.4.2
+version: 0.4.3
 date-released: 2026-12-28
 url: https://juanyuune.github.io/ronna/
 repository-artifact: https://github.com/juanyuune/ronna/releases
